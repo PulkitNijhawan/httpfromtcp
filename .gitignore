@@ -1,0 +1,15 @@
+.DS_Store
+
+# Local binaries and build outputs
+/httpfromtcp
+/httpserver
+/tcplistener
+/udpsender
+bin/
+dist/
+
+# Go tooling
+coverage.out
+
+# Local scratch files
+*.log
